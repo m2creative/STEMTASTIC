@@ -30,7 +30,7 @@ while (fuel > 0) {
 }
 ```
 
-⚠️ If the question is always true, the loop never ends. Press **Ctrl+C** to stop it.
+⚠️ If the question is always true, the loop never ends. Press **Control + C** to stop it.
 
 ## Run it
 

@@ -16,8 +16,10 @@ Being one or two lessons ahead of your students is enough to begin.
 
 ## Before the first class
 
-- Choose Way A or Way B in [Getting Started](../GETTING-STARTED.md) and test it on a **student** computer. School computers often block installs.
-- For Way B, pick one online compiler for everyone. Check its age rules, ads and privacy policy, and try Lesson 2 in it, because typed input works differently on each site.
+- Follow [Getting Started](../GETTING-STARTED.md) on a **student** Mac, signed in as a student. Installing Java usually needs an administrator password, so school-managed Macs may need your IT team.
+- Check each Mac's chip (Apple menu, **About This Mac**). Apple and Intel Macs need different Java downloads.
+- Install everything before the first class so lesson time goes to coding.
+- If installs are blocked, pick one online compiler for everyone. Check its age rules, ads and privacy policy, and try Lesson 2 in it, because typed input works differently on each site.
 - Share this link: https://github.com/m2creative/STEMTASTIC. Students don't need a GitHub account to read or download it.
 - Solutions are in this public repository, so students can find them. Treat challenges as practice, not tests.
 

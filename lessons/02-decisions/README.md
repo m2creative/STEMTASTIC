@@ -42,7 +42,7 @@ The line `import java.util.Scanner;` at the top tells Java where to find it.
 java lessons/02-decisions/WaterChecker.java
 ```
 
-Type a number and press **Enter**. Try `-5`, `20` and `100`.
+Type a number and press **Return**. Try `-5`, `20` and `100`.
 
 ## Change it
 

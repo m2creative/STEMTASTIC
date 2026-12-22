@@ -1,48 +1,58 @@
-# Getting Started
+# Getting Started on a Mac
 
-There are two ways to run Java. **Pick one.** Ask a grown-up to help.
+Do steps 1 to 3 once, with a grown-up. After that, you only need [Every time you code](#every-time-you-code).
 
-| | Best for |
+## 1. Install Java
+
+First, find out which chip your Mac has. Click the Apple menu in the top left corner, then **About This Mac**.
+
+| It says | You need |
 |---|---|
-| **Way A: On your computer** | Windows and Mac computers where you can install things |
-| **Way B: In a web browser** | Chromebooks, tablets and school computers |
+| Chip: **Apple** M1, M2, M3 or another M number | **aarch64** (also called ARM) |
+| Processor: **Intel** | **x64** |
 
-## Way A: On your computer
+1. Go to **https://adoptium.net** and find the latest **LTS** version for **macOS** and your chip.
+2. Download the **.pkg** file.
+3. Open it and follow the steps. Your grown-up may need to type the Mac's password.
 
-### 1. Install Java (only once, with a grown-up)
+## 2. Install Visual Studio Code
 
-1. Go to **https://adoptium.net** and download the latest **LTS** version for your computer.
-2. Open the downloaded file and follow the steps. The normal choices are fine.
+This free app is where you will read, change and run your code.
 
-You also need a program for editing code. We suggest **Visual Studio Code**, free from **https://code.visualstudio.com**.
+1. Go to **https://code.visualstudio.com** and download it for Mac.
+2. Open your **Downloads** folder. If you see a `.zip` or `.dmg` file, double-click it.
+3. Drag **Visual Studio Code** into your **Applications** folder.
 
-### 2. Get the lessons
+Don't use TextEdit for code. It can change your `"` marks into curly ones that Java can't read.
+
+## 3. Get the lessons
 
 You don't need an account.
 
 1. Go to **https://github.com/m2creative/STEMTASTIC**
 2. Click the green **Code** button, then **Download ZIP**.
-3. Unzip it. On Windows, right-click the file and choose **Extract All**. On a Mac, double-click it.
-4. Find the folder whose name starts with `STEMTASTIC`. If there is another `STEMTASTIC` folder inside, use the inside one. The right folder has `lessons` in it.
+3. Open your **Downloads** folder. If you see a ZIP file, double-click it to unzip it. Safari may have done this for you.
+4. Drag the folder whose name starts with `STEMTASTIC` into your **Documents** folder.
 
-### 3. Open the folder
+## Every time you code
 
-1. Open Visual Studio Code.
-2. Click **File**, then **Open Folder**, and choose your STEMTASTIC folder.
-3. If it asks whether you trust the authors, check with your grown-up.
-4. Click **Terminal**, then **New Terminal**. A box opens at the bottom where you can type commands.
+1. Open **Visual Studio Code**.
+2. Click **File**, then **Open Folder**, and choose your STEMTASTIC folder. You should see `lessons` on the left.
+3. Click **Terminal** at the top of the screen, then **New Terminal**. A box opens where you can type commands.
 
-### 4. Check that Java works
+If your Mac asks to let Visual Studio Code use your Documents folder, click **Allow**. If it asks whether you trust the authors, check with your grown-up. If it offers to install Java extensions, you can say no. You don't need them.
 
-Type this in the terminal and press **Enter**:
+### Check that Java works
+
+Type this in the terminal and press **Return**:
 
 ```
 java --version
 ```
 
-You should see a version number. It must be **11 or bigger**. If you just installed Java, close and reopen Visual Studio Code first.
+You should see a version number that is **11 or bigger**.
 
-### 5. Run your first program
+### Run your first program
 
 ```
 java lessons/01-hello/Hello.java
@@ -50,22 +60,21 @@ java lessons/01-hello/Hello.java
 
 If you see a space explorer card, you're ready for [Lesson 1](lessons/01-hello/README.md)! 🎉
 
-**To change a program:** click its file on the left, edit it, **save it** (Ctrl+S, or Cmd+S on a Mac), then run the command again.
+### Handy keys
 
-**To stop a stuck program:** click the terminal and press **Ctrl+C**.
+| To do this | Press |
+|---|---|
+| Save your file (do this before you run it!) | **Command + S** |
+| Undo a mistake | **Command + Z** |
+| Get your last command back in the terminal | **Up arrow** |
+| Stop a stuck program | Click the terminal, then **Control + C** (not Command) |
 
-## Way B: In a web browser
+## If you can't install Java
 
-1. Ask your grown-up or teacher to choose an online Java compiler. Searching for "online Java compiler" finds several free ones.
-2. On the GitHub website, open a lesson and click its `.java` file.
-3. Copy all the code.
-4. Paste it into the online compiler, replacing what was there, and press **Run**.
-
-Good to know:
+Your grown-up or teacher can choose a free online Java compiler. Copy the code from a `.java` file, paste it in and press **Run**.
 
 - If you get an error about the class name, change the name after the first `class` to `Main`.
-- Lessons 2 and 7 ask you to type answers. Some websites have an **Input** box for this. Type every answer there **before** pressing Run, one on each line.
-- Save your work by copying it into a document. The website might not keep it.
+- Lessons 2 and 7 ask for typed answers. If the website has an **Input** box, type every answer there first, one on each line.
 
 ## Fixing errors
 
@@ -78,7 +87,8 @@ Read the **first** error message. It usually tells you the line number.
 | `reached end of file while parsing` | You're missing a `}` |
 | `unclosed string literal` | You're missing a `"` |
 | `incompatible types` | You mixed types, such as putting text in an `int` |
-| `java` is not recognized, or command not found | Java isn't installed, or you need to reopen the terminal |
+| `Unable to locate a Java Runtime`, or `command not found: java` | Java isn't installed. If you just installed it, quit Visual Studio Code with Command + Q and open it again |
+| `illegal character` | You may have curly quotes. Delete them and type `"` again in Visual Studio Code |
 | `file not found` | Make sure you opened the folder that has `lessons` in it |
 
 Still stuck? Read your code out loud, line by line. Then ask a friend or your teacher.
